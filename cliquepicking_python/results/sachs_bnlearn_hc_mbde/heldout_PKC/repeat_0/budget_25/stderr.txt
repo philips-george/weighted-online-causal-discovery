@@ -1,0 +1,15 @@
+num_train_rows = 1900
+num_exp_rows = 100
+num_active_exp_nodes = 4
+algorithm = hc
+score candidate = mbde
+exp counts:
+Warning messages:
+1: In check.data(data, allow.missing = TRUE) :
+  variable Plcg in the data has levels that are not observed in the data.
+2: In check.data(data, allow.missing = TRUE) :
+  variable PIP2 in the data has levels that are not observed in the data.
+3: In check.data(data, allow.missing = TRUE) :
+  variable PKC in the data has levels that are not observed in the data.
+4: In check.data(data, allow.missing = TRUE) :
+  variable Jnk in the data has levels that are not observed in the data.

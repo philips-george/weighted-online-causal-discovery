@@ -1,0 +1,4 @@
+status,n,k,num_rows,num_blacklist_arcs,num_learned_arcs,read_data_sec,blacklist_sec,hc_fit_sec,total_bnlearn_sec,optimized,maxp,method,seed,timeout_seconds,wall_clock_sec,work_dir
+ok,50,2,200,2256,2,0.1,0,0.0,0.1,True,2,bnlearn hc restricted,20250000,300.0,1.4435759000480175,results\runtime_scaling_smoke\bnlearn_tmp\n_50_k_2_seed_20250000
+ok,100,2,200,9506,4,0.02,0,0.0099999999999999,0.03,True,2,bnlearn hc restricted,20300000,300.0,0.3126279000425711,results\runtime_scaling_smoke\bnlearn_tmp\n_100_k_2_seed_20300000
+ok,200,2,200,39006,12,0.05,0,0.03,0.08,True,2,bnlearn hc restricted,20400000,300.0,0.4233815000625327,results\runtime_scaling_smoke\bnlearn_tmp\n_200_k_2_seed_20400000

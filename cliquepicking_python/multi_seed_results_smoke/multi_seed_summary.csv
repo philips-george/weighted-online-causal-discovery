@@ -1,0 +1,6 @@
+seed,status,seconds,n,edge_prob,num_observational_samples,num_interventional_samples,train_rounds,test_start_round,test_end_round,candidate_max_indegree,eta,num_mc_samples,error,skip_reason
+100,skipped_cpdag_estimation_timeout,306.55192440003157,20,0.06,100000,1000,600,600,1000,5,1.1,500,CPDAGEstimationTimeout('observational CPDAG estimation exceeded 300.0 seconds'),observational CPDAG estimation timed out
+101,skipped_cpdag_estimation_timeout,321.9083949000342,20,0.06,100000,1000,600,600,1000,5,1.1,500,CPDAGEstimationTimeout('observational CPDAG estimation exceeded 300.0 seconds'),observational CPDAG estimation timed out
+102,skipped_cpdag_estimation_timeout,321.3516729999101,20,0.06,100000,1000,600,600,1000,5,1.1,500,CPDAGEstimationTimeout('observational CPDAG estimation exceeded 300.0 seconds'),observational CPDAG estimation timed out
+103,skipped_cpdag_estimation_timeout,324.8239503999939,20,0.06,100000,1000,600,600,1000,5,1.1,500,CPDAGEstimationTimeout('observational CPDAG estimation exceeded 300.0 seconds'),observational CPDAG estimation timed out
+104,skipped_cpdag_estimation_timeout,321.52578609995544,20,0.06,100000,1000,600,600,1000,5,1.1,500,CPDAGEstimationTimeout('observational CPDAG estimation exceeded 300.0 seconds'),observational CPDAG estimation timed out

@@ -1,0 +1,2 @@
+"status","n","k","num_rows","num_blacklist_arcs","num_learned_arcs","read_data_sec","blacklist_sec","hc_fit_sec","total_bnlearn_sec","optimized","maxp"
+"ok",5000,2,500,24975006,129,15.45,4.05,307.29,326.79,TRUE,2

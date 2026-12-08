@@ -1,0 +1,6 @@
+num_train_rows = 1850
+num_exp_rows = 50
+num_active_exp_nodes = 5
+algorithm = hc
+score candidate = mbde
+exp counts:

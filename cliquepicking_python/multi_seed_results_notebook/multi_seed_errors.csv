@@ -1,0 +1,187 @@
+seed,status,skip_reason,error_type,error,traceback,n,edge_prob,num_observational_samples,num_interventional_samples,train_rounds,test_end_round,candidate_max_indegree_setting,eta
+104,skipped_cpdag_timeout,Observational CPDAG estimation exceeded the timeout.,CPDAGTimeoutError,CPDAGTimeoutError('seed=104: CPDAG estimation exceeded 300.0s'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 275, in estimate_cpdag_with_timeout
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\.venv\\Scripts\\python.exe', 'C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\multi_seed_results_notebook\\cpdag_timeout_tmp\\seed_104_cpdag_worker.py']' timed out after 300.0 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 338, in run_one_seed_direct
+    problem_est, cpdag_diag = estimate_cpdag_with_timeout(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 288, in estimate_cpdag_with_timeout
+    raise CPDAGTimeoutError(
+CPDAGTimeoutError: seed=104: CPDAG estimation exceeded 300.0s
+",20,0.06,100000,1000,600,1000,5,1.0
+106,skipped_cpdag_timeout,Observational CPDAG estimation exceeded the timeout.,CPDAGTimeoutError,CPDAGTimeoutError('seed=106: CPDAG estimation exceeded 300.0s'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 275, in estimate_cpdag_with_timeout
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\.venv\\Scripts\\python.exe', 'C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\multi_seed_results_notebook\\cpdag_timeout_tmp\\seed_106_cpdag_worker.py']' timed out after 300.0 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 338, in run_one_seed_direct
+    problem_est, cpdag_diag = estimate_cpdag_with_timeout(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 288, in estimate_cpdag_with_timeout
+    raise CPDAGTimeoutError(
+CPDAGTimeoutError: seed=106: CPDAG estimation exceeded 300.0s
+",20,0.06,100000,1000,600,1000,5,1.0
+111,skipped_cpdag_timeout,Observational CPDAG estimation exceeded the timeout.,CPDAGTimeoutError,CPDAGTimeoutError('seed=111: CPDAG estimation exceeded 300.0s'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 275, in estimate_cpdag_with_timeout
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\.venv\\Scripts\\python.exe', 'C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\multi_seed_results_notebook\\cpdag_timeout_tmp\\seed_111_cpdag_worker.py']' timed out after 300.0 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 338, in run_one_seed_direct
+    problem_est, cpdag_diag = estimate_cpdag_with_timeout(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 288, in estimate_cpdag_with_timeout
+    raise CPDAGTimeoutError(
+CPDAGTimeoutError: seed=111: CPDAG estimation exceeded 300.0s
+",20,0.06,100000,1000,600,1000,5,1.0
+114,skipped_rwm_zero_mass,WeightedMecSampler had zero total mass under the estimated CPDAG and candidate parent-set restriction.,PanicException,PanicException('attempted to sample from an empty/zero LogCategorical distribution'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 369, in run_one_seed_direct
+    rwm_checkpoint_run = run_gaussian_rwm_with_checkpoints(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\OneDrive\research\onlinecaus\implementation\CliquePicking\cliquepicking_python\gaussian_rwm_checkpoint_eval.py"", line 277, in run_gaussian_rwm_with_checkpoints
+    dag_t = list(sampler.sample_dag())
+                 ^^^^^^^^^^^^^^^^^^^^
+pyo3_runtime.PanicException: attempted to sample from an empty/zero LogCategorical distribution
+",20,0.06,100000,1000,600,1000,5,1.0
+124,skipped_cpdag_timeout,Observational CPDAG estimation exceeded the timeout.,CPDAGTimeoutError,CPDAGTimeoutError('seed=124: CPDAG estimation exceeded 300.0s'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 275, in estimate_cpdag_with_timeout
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\.venv\\Scripts\\python.exe', 'C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\multi_seed_results_notebook\\cpdag_timeout_tmp\\seed_124_cpdag_worker.py']' timed out after 300.0 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 338, in run_one_seed_direct
+    problem_est, cpdag_diag = estimate_cpdag_with_timeout(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 288, in estimate_cpdag_with_timeout
+    raise CPDAGTimeoutError(
+CPDAGTimeoutError: seed=124: CPDAG estimation exceeded 300.0s
+",20,0.06,100000,1000,600,1000,5,1.0
+125,skipped_cpdag_timeout,Observational CPDAG estimation exceeded the timeout.,CPDAGTimeoutError,CPDAGTimeoutError('seed=125: CPDAG estimation exceeded 300.0s'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 275, in estimate_cpdag_with_timeout
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\.venv\\Scripts\\python.exe', 'C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\multi_seed_results_notebook\\cpdag_timeout_tmp\\seed_125_cpdag_worker.py']' timed out after 300.0 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 338, in run_one_seed_direct
+    problem_est, cpdag_diag = estimate_cpdag_with_timeout(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 288, in estimate_cpdag_with_timeout
+    raise CPDAGTimeoutError(
+CPDAGTimeoutError: seed=125: CPDAG estimation exceeded 300.0s
+",20,0.06,100000,1000,600,1000,5,1.0
+132,skipped_cpdag_timeout,Observational CPDAG estimation exceeded the timeout.,CPDAGTimeoutError,CPDAGTimeoutError('seed=132: CPDAG estimation exceeded 300.0s'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 275, in estimate_cpdag_with_timeout
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 552, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1211, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\anaconda3\Lib\subprocess.py"", line 1632, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\.venv\\Scripts\\python.exe', 'C:\\Users\\u2470130\\OneDrive\\research\\onlinecaus\\implementation\\CliquePicking\\cliquepicking_python\\multi_seed_results_notebook\\cpdag_timeout_tmp\\seed_132_cpdag_worker.py']' timed out after 300.0 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 338, in run_one_seed_direct
+    problem_est, cpdag_diag = estimate_cpdag_with_timeout(
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 288, in estimate_cpdag_with_timeout
+    raise CPDAGTimeoutError(
+CPDAGTimeoutError: seed=132: CPDAG estimation exceeded 300.0s
+",20,0.06,100000,1000,600,1000,5,1.0
+138,skipped_rwm_zero_mass,WeightedMecSampler had zero total mass under the estimated CPDAG and candidate parent-set restriction.,PanicException,PanicException('attempted to sample from an empty/zero LogCategorical distribution'),"Traceback (most recent call last):
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 503, in <module>
+    wide_row, long_summary = run_one_seed_direct(seed)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\AppData\Local\Temp\ipykernel_20696\1858465361.py"", line 369, in run_one_seed_direct
+    rwm_checkpoint_run = run_gaussian_rwm_with_checkpoints(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\u2470130\OneDrive\research\onlinecaus\implementation\CliquePicking\cliquepicking_python\gaussian_rwm_checkpoint_eval.py"", line 277, in run_gaussian_rwm_with_checkpoints
+    dag_t = list(sampler.sample_dag())
+                 ^^^^^^^^^^^^^^^^^^^^
+pyo3_runtime.PanicException: attempted to sample from an empty/zero LogCategorical distribution
+",20,0.06,100000,1000,600,1000,5,1.0

@@ -1,0 +1,12 @@
+   node num_exp_rows
+1   Raf            0
+2   Mek           50
+3  Plcg            0
+4  PIP2           50
+5  PIP3            0
+6   Erk            0
+7   Akt            0
+8   PKA           50
+9   PKC           50
+10  P38            0
+11  Jnk            0

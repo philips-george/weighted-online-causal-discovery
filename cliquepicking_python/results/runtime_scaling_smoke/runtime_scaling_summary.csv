@@ -1,0 +1,7 @@
+method,n,k,mean_sec,std_sec,count,se_sec
+RWM exact weighted MEC sampler,50,2,0.00962129991967231,,1,
+bnlearn hc restricted,50,2,0.1,,1,
+RWM exact weighted MEC sampler,100,2,0.024449200020171702,,1,
+bnlearn hc restricted,100,2,0.03,,1,
+RWM exact weighted MEC sampler,200,2,0.03284140001051128,,1,
+bnlearn hc restricted,200,2,0.08,,1,
